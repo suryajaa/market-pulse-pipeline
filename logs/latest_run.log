@@ -1,5 +1,5 @@
-Market Pulse Pipeline run: 2026-12-24T18:06:55.966329+00:00
+Market Pulse Pipeline run: 2026-12-25T18:08:08.940103+00:00
 
-[SUCCESS] frankfurter: 4 rows (2026-12-24T18:06:52.755791+00:00)
-[SUCCESS] coingecko: 3 rows (2026-12-24T18:06:53.578523+00:00)
-[SUCCESS] fred: 27 rows across 3 series (2026-12-24T18:06:55.235423+00:00)
+[SUCCESS] frankfurter: 4 rows (2026-12-25T18:08:05.125801+00:00)
+[SUCCESS] coingecko: 3 rows (2026-12-25T18:08:06.180629+00:00)
+[SUCCESS] fred: 24 rows across 3 series (2026-12-25T18:08:08.016342+00:00)
